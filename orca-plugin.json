@@ -1,0 +1,19 @@
+{
+  "$schema": "https://raw.githubusercontent.com/stablyai/orca/main/docs/schemas/plugins/orca-plugin.v2.schema.json",
+  "manifestVersion": 2,
+  "id": "gh44-orca-sync",
+  "name": "gh44 Orca Sync",
+  "version": "0.1.0",
+  "description": "Unofficial. Keeps Orca settings, shortcuts, plugins and bots the same on every computer through a private GitHub repo you own.",
+  "author": { "name": "gentrithalili1", "url": "https://github.com/gentrithalili1" },
+  "repository": "https://github.com/gentrithalili1/gh44-orca-sync",
+  "license": "MIT",
+  "engines": { "orca": ">=1.4.329" },
+  "execution": "trusted-worker",
+  "pluginApi": 1,
+  "main": "src/worker/main.ts",
+  "contributes": {
+    "panels": [{ "id": "sync", "title": "Orca Sync", "icon": "refresh", "entry": "src/panel/index.html", "ui": "html" }]
+  },
+  "capabilities": [{ "kind": "storage:own" }]
+}
